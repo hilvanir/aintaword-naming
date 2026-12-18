@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ain't a Word! — The story behind your name · Naming with real etymology</title>
+<meta name="description" content="From the Ain't a Word! channel: a personalized, source-backed story of your name — for you, a baby, or a gift — and naming for brands and products built on real etymology. No invented meanings.">
+<link rel="icon" href="logo.png">
+<meta property="og:title" content="Ain't a Word! — The story behind your name">
+<meta property="og:description" content="Every word has a story. We research yours — with sources, and hypotheses labeled as hypotheses.">
+<meta property="og:image" content="logo.png">
+<style>
+  :root{
+    --cream:#F7EEDD; --navy:#12243D; --terracotta:#C96A3B; --terracotta-dark:#9E4F24;
+    --gold:#E8B84B; --navy-2:#1B3357; --cream-2:#FFF9EE; --text:#26303E; --muted:#4E5969;
+    --radius:18px; --shadow:0 10px 30px rgba(18,36,61,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
+  h1,h2,h3{font-family:"Arial Narrow","Segoe UI",system-ui,sans-serif;letter-spacing:.01em;color:var(--navy);line-height:1.15}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:var(--cream);padding:10px 16px;z-index:10}
+  .skip:focus{left:0}
+  header{background:var(--navy);color:var(--cream);padding:14px 0}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
+  .logo img{width:52px;height:52px;border-radius:12px}
+  .logo strong{display:block;font-size:1.05rem;letter-spacing:.02em}
+  .logo small{display:block;color:#C9D4E6;font-size:.82rem}
+  nav a{color:var(--cream);text-decoration:none;margin-left:18px;font-size:.95rem}
+  nav a:hover{color:var(--gold)}
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 70%);color:var(--cream);padding:60px 0 68px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(circle at 88% 18%,rgba(232,184,75,.20) 0 90px,transparent 91px),
+    radial-gradient(circle at 6% 92%,rgba(201,106,59,.25) 0 120px,transparent 121px)}
+  .hero .wrap{position:relative}
+  .kicker{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;margin-bottom:14px}
+  .hero h1{color:var(--cream);font-size:clamp(2rem,5.2vw,3.4rem);max-width:780px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero p{max-width:660px;margin:18px 0 0;color:#E7DFCE;font-size:1.1rem}
+  .hero .intro-line{font-style:italic;color:#C9D4E6;font-size:1rem}
+  .buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;transition:transform .15s ease,box-shadow .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--terracotta-dark);color:#fff;box-shadow:0 8px 20px rgba(201,106,59,.4)}
+  .btn-secondary{border:2px solid var(--gold);color:var(--gold);background:transparent}
+  section{padding:60px 0}
+  section h2{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:12px}
+  .intro{max-width:740px;color:var(--muted);margin-bottom:32px;font-size:1.05rem}
+  .center{text-align:center}
+  .case{background:var(--cream-2);border:2px dashed var(--gold);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+  .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+  .case h3{font-size:1.5rem;margin-bottom:10px}
+  .ladder{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0;font-weight:700;color:var(--navy)}
+  .ladder span{background:#fff;border:1.5px solid #E4D6BC;padding:7px 14px;border-radius:999px}
+  .ladder .arrow{border:0;background:none;color:var(--terracotta-dark);padding:0 2px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .card{background:#fff;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);border-top:5px solid var(--terracotta)}
+  .card:nth-child(2){border-top-color:var(--gold)}
+  .card:nth-child(3){border-top-color:var(--navy)}
+  .card h3{margin-bottom:10px;font-size:1.2rem}
+  .card ul{list-style:none}
+  .card li{padding:5px 0 5px 24px;position:relative;color:var(--muted);font-size:.97rem}
+  .card li::before{content:"✓";position:absolute;left:0;color:var(--terracotta-dark);font-weight:800}
+  .card .time{margin-top:14px;font-size:.9rem;color:var(--navy);font-weight:700}
+  .quote-note{margin-top:26px;color:var(--muted);font-size:1.02rem}
+  .quote-note a{color:var(--terracotta-dark);font-weight:700}
+  .dark{background:var(--navy);color:var(--cream)}
+  .dark h2{color:var(--cream)}
+  .dark .intro{color:#C9D4E6}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;counter-reset:step}
+  .step{background:rgba(247,238,221,.07);border:1px solid rgba(247,238,221,.18);border-radius:var(--radius);padding:24px}
+  .step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;margin-bottom:14px}
+  .step h3{color:var(--cream);font-size:1.08rem;margin-bottom:8px}
+  .step p{color:#D8DFEC;font-size:.94rem}
+  .poster{background:var(--cream-2);border:2px solid #E4D6BC;border-radius:var(--radius);box-shadow:var(--shadow);padding:36px;max-width:760px;margin:0 auto;text-align:left}
+  .poster .name{font-family:"Arial Narrow","Segoe UI",sans-serif;font-size:2rem;font-weight:800;letter-spacing:.06em;color:var(--navy);text-align:center}
+  .poster .pron{color:var(--terracotta-dark);font-weight:700;text-align:center;margin-bottom:18px}
+  .poster p{margin-bottom:14px;color:var(--text)}
+  .poster .sources{font-size:.88rem;color:var(--muted);border-top:1px solid #E4D6BC;padding-top:12px}
+  .limits{background:#fff;border-left:6px solid var(--terracotta);border-radius:12px;padding:28px;box-shadow:var(--shadow)}
+  .limits h3{margin-bottom:12px}
+  .limits li{margin:0 0 10px 20px;color:var(--muted)}
+  details{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:18px 22px;margin-bottom:14px}
+  summary{font-weight:700;color:var(--navy);cursor:pointer}
+  details p{margin-top:10px;color:var(--muted)}
+  .soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .soon .card{border-top-color:var(--gold);opacity:.92}
+  .form-box{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:34px;max-width:760px;margin:0 auto}
+  .field{margin-bottom:20px}
+  .field label{display:block;font-weight:700;color:var(--navy);margin-bottom:7px}
+  .field label small{font-weight:400;color:var(--muted)}
+  .field input,.field textarea,.field select{width:100%;padding:13px 15px;border:1.5px solid #DCCFB4;border-radius:12px;background:var(--cream-2);font:inherit;color:var(--text)}
+  .consent{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:.95rem;margin-bottom:22px}
+  .consent input{margin-top:4px;width:18px;height:18px;flex:none}
+  .form-note{color:var(--muted);font-size:.95rem;margin-top:16px}
+  .form-note a{color:var(--terracotta-dark);font-weight:700}
+  #fallback{display:none;margin-top:20px;background:var(--cream-2);border:1.5px dashed var(--gold);border-radius:12px;padding:18px}
+  #fallback textarea{width:100%;min-height:150px;font:inherit;padding:12px;border:1px solid #DCCFB4;border-radius:8px;background:#fff}
+  footer{background:var(--navy);color:#C9D4E6;padding:44px 0;text-align:center}
+  footer strong{color:var(--cream)}
+  footer a{color:var(--gold)}
+  @media (max-width:640px){ nav{display:none} section{padding:44px 0} .form-box,.poster{padding:24px} }
+</style>
+</head>
+<body>
+<a class="skip" href="#request">Skip to the request form</a>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <img src="logo.png" alt="Ain't a Word! logo" width="52" height="52">
+      <span><strong>AIN'T A WORD!</strong><small>It's history · etymology · curiosity</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#your-name">Your name's story</a>
+      <a href="#naming">Naming</a>
+      <a href="#faq">FAQ</a>
+      <a href="#request">Request a quote</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="kicker">A good name is a name with a story</p>
+    <h1>The story behind <em>your name</em> — researched, not invented.</h1>
+    <p>From the <strong>Ain't a Word!</strong> channel to you: we trace where a name came from, the road it traveled, and what it meant along the way — with sources. Fact is fact, and a hypothesis is labeled a hypothesis. No name-generator, no made-up meaning.</p>
+    <p class="intro-line">“Ain't a word. It's history. It's curiosity. It's discovery… Every word has a story. We follow it.”</p>
+    <div class="buttons">
+      <a class="btn btn-primary" href="#request">Request a quote</a>
+      <a class="btn btn-secondary" href="#your-name">See how it works</a>
+    </div>
+  </div>
+</div>
+
+<section id="case">
+  <div class="wrap">
+    <h2>Our first case is ourselves</h2>
+    <p class="intro">Before naming anything for anyone else, we named this channel the same way we work for you: by researching the word for real.</p>
+    <div class="case">
+      <span class="badge">Case No. 1 · Ain't a Word!</span>
+      <h3>A “wrong” word everyone says</h3>
+      <p>“Ain't” is a contraction that has lived in spoken English for centuries — covering <em>am not</em>, <em>are not</em>, <em>is not</em>, and later <em>has not / have not</em>. Formal writing still frowns at it, yet the whole English-speaking world understands it instantly:</p>
+      <div class="ladder" aria-label="How the channel name was built">
+        <span>am not / are not / is not</span><span class="arrow">→</span>
+        <span>ain't</span><span class="arrow">→</span>
+        <span>“That ain't a word!”</span><span class="arrow">→</span>
+        <span><strong>Ain't a Word! — It's history</strong></span>
+      </div>
+      <p>The result: a name nobody confuses with another channel, everybody can say, and that already carries its own story — the friendly contradiction of a “wrong” word naming a channel that teaches words. That is what a name with etymology does: it doesn't need explaining, it explains itself.</p>
+    </div>
+  </div>
+</section>
+
+<section id="your-name" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="center">The story behind your name</h2>
+    <p class="intro center" style="margin-left:auto;margin-right:auto">A personalized digital poster that tells, with sources, where your first name or family name came from — to gift, to frame, or to keep. “Name meaning” websites invent; here, we show the journey and say plainly what is known and what is not.</p>
+
+    <div class="poster" aria-label="Shortened example of the name-story poster">
+      <p class="name">MARIA SILVA</p>
+      <p class="pron">ma-REE-a SEEL-va</p>
+      <p><strong>Maria</strong> — a name that crossed the Mediterranean: from the Hebrew <em>Miryam</em>, through Greek and Latin, spread around the world with Christianity. Its original meaning has been debated for centuries — the most cited hypotheses link it to “beloved” or to “rebellion”. The honest truth: nobody knows for sure, and that is exactly what makes Maria one of the most traveled names on the planet.</p>
+      <p><strong>Silva</strong> — from the Latin <em>silva</em>, “forest, woods”. It began in Portugal as the family name of people who lived by the forest, then crossed the Atlantic. It is the most common surname in Brazil today — which does not mean every Silva is related: the name arose in many places at once, wherever there was a forest and someone living beside it.</p>
+      <p><em>Curiosity:</em> Maria + Silva joins a 2,000-year-old mystery with a landscape. One came from faith; the other, from the forest.</p>
+      <p class="sources">Shortened example. The full poster includes the word's journey, a historical curiosity, and the sources consulted at the foot of the page. Hypotheses are marked as hypotheses.</p>
+    </div>
+
+    <div class="grid" style="margin-top:40px">
+      <div class="card">
+        <h3>Essential</h3>
+        <ul>
+          <li>1 first name <em>or</em> 1 family name</li>
+          <li>High-resolution digital poster (A4 and A3), ready to print and frame</li>
+          <li>Phone version for stories and status</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Complete</h3>
+        <ul>
+          <li>First name + family name</li>
+          <li>Personalized dedication text</li>
+          <li>Extra curiosity and 1 text adjustment</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Family</h3>
+        <ul>
+          <li>Up to 4 names, matching artwork</li>
+          <li>Personalized dedication text</li>
+          <li>Made for a family gift</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="quote-note center">This is not genealogy and not an “official” family crest — it is the researched history of the word you carry. <a href="#request">Request a quote</a> and we reply with the price and timeline for your case, no commitment.</p>
+  </div>
+</section>
+
+<section class="dark" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="intro">Simple steps, from your first message to the finished file. You don't need to know etymology — that part is ours.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>You tell us the name</h3>
+        <p>Fill in the short form below: the exact spelling, who it's for, and the occasion. A baby's name, a gift, your own name — all welcome.</p>
+      </div>
+      <div class="step">
+        <h3>We reply with a quote</h3>
+        <p>We answer by email with the package, price, and estimated timeline for your request. Nothing is charged at this stage.</p>
+      </div>
+      <div class="step">
+        <h3>We research with sources</h3>
+        <p>Dictionaries and references in hand, we trace the name's origin, route, and meaning — marking every hypothesis as a hypothesis.</p>
+      </div>
+      <div class="step">
+        <h3>You receive the poster</h3>
+        <p>The finished digital poster (plus the phone version) arrives by email, ready to print, frame, or send as a gift.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="naming">
+  <div class="wrap">
+    <h2>Naming for brands and products</h2>
+    <p class="intro">Creating a name for a company, product, service, or project using real etymology: every option comes with its origin, meaning, pronunciation, and the risks you should know before choosing.</p>
+    <p class="intro"><strong>Already have a business?</strong> We also name the new product, service, or line you are about to launch — without touching the brand you already have.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Essential</h3>
+        <ul>
+          <li>Briefing by form</li>
+          <li>10 name options, each with origin and meaning</li>
+          <li>Basic check: web search, social handles, and domain</li>
+          <li>Our final recommendation</li>
+        </ul>
+        <p class="time">Estimated timeline: 5 business days from complete briefing and payment</p>
+      </div>
+      <div class="card">
+        <h3>Complete</h3>
+        <ul>
+          <li>Everything in Essential</li>
+          <li>20 options across 3 creative territories</li>
+          <li>Brand story of the chosen name, ready for your “about” page</li>
+          <li>Slogan/tagline: 5 options</li>
+          <li>1 refinement round</li>
+        </ul>
+        <p class="time">Estimated timeline: 7 business days from complete briefing and payment</p>
+      </div>
+      <div class="card">
+        <h3>Premium</h3>
+        <ul>
+          <li>Everything in Complete</li>
+          <li>Briefing and presentation calls</li>
+          <li>Names for a product or service line</li>
+          <li>Pronunciation and usage guide</li>
+          <li>2 refinement rounds</li>
+        </ul>
+        <p class="time">Estimated timeline: 10 business days from complete briefing and payment</p>
+      </div>
+    </div>
+    <p class="quote-note">Prices are set in the quote, according to the size of the project. <a href="#request">Request a quote</a> — no commitment.</p>
+  </div>
+</section>
+
+<section style="padding-top:0" aria-label="Who this is for">
+  <div class="wrap">
+    <h2>Who is this for?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>A baby's name</h3>
+        <ul>
+          <li>Choosing between names and want the real story of each</li>
+          <li>A keepsake poster for the nursery or the birth announcement</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>A gift with meaning</h3>
+        <ul>
+          <li>Birthdays, weddings, Mother's and Father's Day</li>
+          <li>A dedication written for the person, not a template</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>A brand being born</h3>
+        <ul>
+          <li>A name that is easy to say, easy to remember, and has a story to tell</li>
+          <li>Checked for awkward meanings in other languages before you commit</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="limits">
+      <h3>Honest limits — please read before requesting</h3>
+      <ul>
+        <li><strong>We do not guarantee trademark registration</strong> or legal availability in any country. We deliver the name research and our recommendation; registration is a separate step, with a lawyer or specialist.</li>
+        <li><strong>We do not guarantee a free domain or social handle.</strong> We check and report the status at delivery time — what is free today can be taken tomorrow.</li>
+        <li><strong>The name story is not genealogy.</strong> It is the history of the word/name itself, not a family-tree investigation, and the same surname does not mean the same family or the same crest.</li>
+        <li><strong>We do not design logos</strong> in this service. We take care of the name and its story.</li>
+        <li>We research with sources and label hypotheses as hypotheses — including when a name's origin is uncertain. That is the channel's rule, and it applies to your name too.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>How much does it cost?</summary>
+      <p>We quote each request individually, by email, before any payment — the price depends on the package and the size of the project. Asking for a quote costs nothing and commits you to nothing.</p>
+    </details>
+    <details>
+      <summary>What exactly do I receive?</summary>
+      <p>For a name story: a high-resolution digital poster (A4 and A3) ready to print and frame, plus a phone version — with the name, its pronunciation, origin, journey, meaning, a curiosity, and the sources. For naming: a presentable document (PDF) with the options, the story of each name, the checks we ran, and our recommendation.</p>
+    </details>
+    <details>
+      <summary>What if nobody knows my name's origin for sure?</summary>
+      <p>Then we say so — and show the main hypotheses and why specialists debate them. An honest mystery, well told, is worth more than a pretty invented meaning. The Maria example above is exactly that case.</p>
+    </details>
+    <details>
+      <summary>Can you research a name from any language or country?</summary>
+      <p>We research names from many origins and tell you upfront, in the quote reply, if a particular name is outside what we can research responsibly. We would rather decline than invent.</p>
+    </details>
+    <details>
+      <summary>How do I pay, and when?</summary>
+      <p>Payment details are arranged by email after you approve the quote — never through this page. This page only starts the conversation.</p>
+    </details>
+    <details>
+      <summary>Who is behind this?</summary>
+      <p>The team behind the <a href="https://www.youtube.com/@aintawordchannel" target="_blank" rel="noopener">Ain't a Word!</a> channel — etymology, history, and curiosities, in simple English for the whole world. Watch a video and you will see exactly how we research.</p>
+    </details>
+  </div>
+</section>
+
+<section style="padding-top:0" aria-label="Coming soon">
+  <div class="wrap">
+    <h2>More from the channel</h2>
+    <p class="intro">Two more pieces of the Ain't a Word! world are on the way. They are not live yet — this is a placeholder, not a promise with a date.</p>
+    <div class="soon">
+      <div class="card">
+        <h3>Word quiz <span class="badge" style="margin:0 0 0 6px">Coming soon</span></h3>
+        <ul><li>Guess where everyday words came from — and check your score</li></ul>
+      </div>
+      <div class="card">
+        <h3>E-book <span class="badge" style="margin:0 0 0 6px">Coming soon</span></h3>
+        <ul><li>Words that traveled the world, told as stories with maps and sources</li></ul>
+      </div>
+      <div class="card">
+        <h3>The channel</h3>
+        <ul><li><a href="https://www.youtube.com/@aintawordchannel" target="_blank" rel="noopener">youtube.com/@aintawordchannel</a> — every word has a story</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="request" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="center">Request a quote</h2>
+    <p class="intro center" style="margin-left:auto;margin-right:auto">Tell us what you need. This form opens your own email app with the message ready — nothing is sent until you press send there, and there is no payment on this page.</p>
+    <form class="form-box" id="quote-form" novalidate>
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Your email <small>(where we reply)</small></label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="f-type">What are you requesting?</label>
+        <select id="f-type" name="type" required>
+          <option value="">Choose one…</option>
+          <option value="Name story — Essential (1 name)">The story behind a name — Essential (1 name)</option>
+          <option value="Name story — Complete (first + family name)">The story behind a name — Complete (first + family name)</option>
+          <option value="Name story — Family (up to 4 names)">The story behind a name — Family (up to 4 names)</option>
+          <option value="Naming for a brand/product">Naming for a brand or product</option>
+          <option value="Something else / not sure yet">Something else / not sure yet</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-message">Tell us more <small>(the exact name spelling, who it's for, the occasion — or what you want to name)</small></label>
+        <textarea id="f-message" name="message" rows="6" required></textarea>
+      </div>
+      <label class="consent">
+        <input type="checkbox" id="f-consent" required>
+        <span>I agree that Ain't a Word! may use my name, email, and message only to reply to this request. No newsletter, no sharing with third parties.</span>
+      </label>
+      <button class="btn btn-primary" type="submit" style="width:100%">Open my email app with this request</button>
+      <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+      <p class="form-note">Prefer to write directly? Email us at <a href="mailto:aintawordchannel@gmail.com">aintawordchannel@gmail.com</a>.</p>
+      <div id="fallback">
+        <p><strong>Your email app didn't open?</strong> Copy the text below and send it to <a href="mailto:aintawordchannel@gmail.com">aintawordchannel@gmail.com</a>:</p>
+        <textarea id="fallback-text" readonly aria-label="Your request text to copy"></textarea>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ain't a Word!</strong> — it's history. Every word has a story.</p>
+    <p style="margin-top:8px">Watch the channel: <a href="https://www.youtube.com/@aintawordchannel" target="_blank" rel="noopener">youtube.com/@aintawordchannel</a></p>
+    <p style="margin-top:8px">If we pronounce a word crooked, correct us in the comments. That's how language moves.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('quote-form');
+  var status = document.getElementById('form-status');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var email = document.getElementById('f-email').value.trim();
+    var type = document.getElementById('f-type').value;
+    var message = document.getElementById('f-message').value.trim();
+    var consent = document.getElementById('f-consent').checked;
+    if(!name || !email || !type || !message){
+      status.textContent = 'Please fill in your name, email, request type, and message.';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      status.textContent = 'That email looks incomplete — please check it.';
+      return;
+    }
+    if(!consent){
+      status.textContent = 'Please tick the consent box so we may reply to you.';
+      return;
+    }
+    var subject = 'Quote request — ' + type;
+    var body = 'Name: ' + name + '\n' +
+               'Email: ' + email + '\n' +
+               'Request type: ' + type + '\n\n' +
+               message + '\n\n' +
+               '(Sent from the Ain\'t a Word! naming page. I agree my details are used only to reply to this request.)';
+    var mailto = 'mailto:aintawordchannel@gmail.com' +
+                 '?subject=' + encodeURIComponent(subject) +
+                 '&body=' + encodeURIComponent(body);
+    status.textContent = 'Opening your email app… review the message there and press send. Nothing has been sent yet.';
+    document.getElementById('fallback-text').value = 'To: aintawordchannel@gmail.com\nSubject: ' + subject + '\n\n' + body;
+    document.getElementById('fallback').style.display = 'block';
+    window.location.href = mailto;
+  });
+})();
+</script>
+</body>
+</html>
